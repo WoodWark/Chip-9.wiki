@@ -12,13 +12,13 @@ Opcode table
 
 Instruction Set
 ====================================
-0x00E CLEAR
-0x001 MOV [REG], Value.
-0x002 EXIT
-0x003 MOV REG1, [Reg number]
-0x004 PRINT [REG]
-0x005 HLT
-0x006 PUSH [REG] - By default it pushes to memory address 0x200 (512)
+- 0x00E CLEAR
+- 0x001 MOV [REG], Value.
+- 0x002 EXIT
+- 0x003 MOV REG1, [Reg number]
+- 0x004 PRINT [REG]
+- 0x005 HLT
+- 0x006 PUSH [REG] - By default it pushes to memory address 0x200 (512)
 
 Assigned Register numbers:
 
