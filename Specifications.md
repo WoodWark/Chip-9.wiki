@@ -17,17 +17,8 @@ is almost the same in chip 8: 4096 (4096 memory KB)
 
 Here's the memory structure.
 
---------------
-|	     |
-|	     |
-|   Output   | (Any graphics and such are printed here in the output)
-|	     |
-|	     |
--------------- - 0x200 (512)
-|	     |
-|     ROM    | (Where rom contents are stored)
-|	     |
--------------- - 0x0 (0)
+![image](https://github.com/WoodWark/Chip-9/assets/117720256/9f158f28-745c-49a2-8922-62a23993b9c3)
+
 
 For res it should be: 64 * 32 (2048)
 
