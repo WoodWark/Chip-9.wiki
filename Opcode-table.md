@@ -1,14 +1,6 @@
 Opcode table
-===================================
-| "0x00E"	"Clears the Console."|
-| "0x001"	"Mov Value to REG"|
-| "0x002"	"Exits the ROM (ends)" |
-| "0x003"	"HLT without a message" |
-| "0x004"	"Print contents of a Register too Output"|
-| "0x005"	"HLT's the CPU"|
-| "0x006"   "'Pushes' a REG's value into output memory"|
-| "0x007"   "Declare function along with code."|
-====================================
+![image](https://github.com/WoodWark/Chip-9/assets/117720256/a61630eb-ec84-4d04-97ca-cc675724b8ac)
+
 
 Instruction Set
 ====================================
